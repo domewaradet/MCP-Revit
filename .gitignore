@@ -1,0 +1,41 @@
+# Build outputs
+addin/RevitMcpAddin/bin/
+addin/RevitMcpAddin/obj/
+server/build/
+server/dist/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+*.egg-info/
+
+# Logs and temp
+*.log
+err.log
+out.log
+stderr.log
+stdout.log
+*.tmp
+
+# Local scripts / scratch
+params_out.txt
+test_error.txt
+test_input.txt
+test_output.txt
+rebar_pts.json
+tag_moves.json
+แบบ/
+
+# Secrets / config
+claude_mcp_config.json
+
+# Zip artifacts
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Revit MCP Addin</Name>
+    <Assembly>C:\Users\VRC101\RevitMCP\addin\RevitMcpAddin\bin\Release\net8.0-windows\RevitMcpAddin.dll</Assembly>
+    <FullClassName>RevitMcpAddin.App</FullClassName>
+    <ClientId>a1b2c3d4-e5f6-7890-abcd-ef1234567890</ClientId>
+    <VendorId>RevitMCP</VendorId>
+    <VendorDescription>Revit MCP Bridge</VendorDescription>
+  </AddIn>
+</RevitAddIns>
